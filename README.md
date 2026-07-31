@@ -84,7 +84,7 @@ A default **Admin** account is created automatically the first time the app
 runs:
 
 - **Username:** `admin`
-- **Password:** `admin123`
+- **Password:** 'email me at paulmakarimayi@gmail.com'
 
 ⚠️ **Change this before any public/real deployment** — it's a demo
 placeholder. Once logged in as any user (including admin), open the
@@ -138,14 +138,6 @@ streamlit run app.py
 The app opens automatically at `http://localhost:8501`.
 
 ---
-
-## ☁️ Deployment (Free)
-
-### Streamlit Community Cloud
-1. Push this repo to GitHub (public).
-2. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-3. Click **New app** → select this repo → set main file to `app.py` → **Deploy**.
-4. You'll get a public link like `https://your-app-name.streamlit.app`.
 
 ### Hugging Face Spaces (backup option)
 1. Create a free account at [huggingface.co](https://huggingface.co).
