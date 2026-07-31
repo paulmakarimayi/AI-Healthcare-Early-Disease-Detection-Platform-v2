@@ -1,0 +1,46 @@
+{
+  "note": "Contact numbers verified via public directories as of July 2026. Phone numbers for Zimbabwean institutions can change; always confirm with a live web search or the facility directly before an official demo or real deployment.",
+  "emergency_numbers": {
+    "national_all_emergencies": "999",
+    "ambulance_national": "994",
+    "econet_toll_free": "112",
+    "netone_toll_free": "114"
+  },
+  "hospitals": [
+    {
+      "name": "Parirenyatwa Group of Hospitals",
+      "type": "Public - Central Referral Hospital",
+      "location": "Mazowe Street, Harare",
+      "phone": "+263 242 701555",
+      "distance_km": 3.2
+    },
+    {
+      "name": "Harare General Hospital (Sally Mugabe Central Hospital)",
+      "type": "Public - Central Referral Hospital",
+      "location": "Lobengula Street, Southerton, Harare",
+      "phone": "+263 242 621143",
+      "distance_km": 5.0
+    },
+    {
+      "name": "Avondale Clinic",
+      "type": "Private Clinic",
+      "location": "Derry Circle, Avondale, Harare",
+      "phone": "+263 4 336524",
+      "distance_km": 4.1
+    },
+    {
+      "name": "Arundel Hospital (Arundel Mediclinic)",
+      "type": "Private Hospital",
+      "location": "92 Norfolk Road, Mount Pleasant, Harare",
+      "phone": "+263 24 2301477",
+      "distance_km": 6.3
+    },
+    {
+      "name": "Nkayi District Hospital",
+      "type": "Public - Rural District Hospital",
+      "location": "Nkayi, Matabeleland North",
+      "phone": "+263 55 8461",
+      "distance_km": 1.8
+    }
+  ]
+}

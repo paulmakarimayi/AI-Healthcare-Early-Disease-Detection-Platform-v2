@@ -1,0 +1,11 @@
+{
+  "admin": {
+    "password_hash": "a458e3682587880ade6484fa93cfa57bbe676b3d884898077b6d74662b6ad26e",
+    "salt": "20792e4d39995c62",
+    "role": "admin",
+    "requested_role": "admin",
+    "status": "approved",
+    "created_at": "2026-07-31 14:17",
+    "last_login": "2026-07-31 14:18"
+  }
+}
